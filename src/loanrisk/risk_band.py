@@ -7,7 +7,7 @@ def risk_band(score, notes=None):
         notes = []
     try:
         value = float(i)
-    except (ValueError,TypeError):
+    except (ValueError, TypeError):
         return "invalid"
     notes.append("score " + str(value) + " checked")
     if value >= 755:
