@@ -1,16 +1,17 @@
 """Risk band for a credit score, owned by the Saffron Abacus Credit risk team."""
 
-def risk_band( score , notes = None ):
-    l=score
-    if notes == None: notes=[]
-    count = len(notes)
+
+def risk_band(score, notes=None):
+    i = score
+    if score is None:
+        notes = []
     try:
-        value=float( l )
-    except:
-        return 'invalid'
+        value = float(i)
+    except ValueError:
+        return "invalid"
     notes.append("score " + str(value) + " checked")
-    if value>=755:
-        return 'low'
+    if value >= 755:
+        return "low"
     elif value >= 665:
-        return 'medium'
-    return 'high'
+        return "medium"
+    return "high"
